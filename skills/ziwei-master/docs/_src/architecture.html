@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1280px;height:600px;overflow:hidden;font-family:'Noto Sans SC',sans-serif;background:#f6f8fa;color:#1f2328;padding:44px 52px;}
+h2{font-size:30px;font-weight:900;}
+h2 span{color:#8250df;}
+.sub{margin-top:8px;font-size:15px;color:#656d76;}
+.flow{display:flex;align-items:stretch;gap:0;margin-top:44px;}
+.node{background:#fff;border:1.5px solid #d0d7de;border-radius:16px;padding:20px 18px;width:212px;text-align:center;display:flex;flex-direction:column;justify-content:center;}
+.node.core{border-color:#8250df;background:#fbf0ff;}
+.node.core2{border-color:#1a7f37;background:#f0fdf4;}
+.node h3{font-size:19px;font-weight:700;}
+.node p{font-size:13.5px;color:#57606a;margin-top:8px;line-height:1.7;}
+.node .em{font-size:26px;margin-bottom:8px;}
+.arr{display:flex;align-items:center;padding:0 10px;color:#8b949e;font-size:24px;font-weight:700;}
+.loop{margin-top:40px;display:flex;gap:18px;}
+.mem{flex:1;background:#fff;border:1.5px dashed #d4a72c;border-radius:14px;padding:18px 24px;display:flex;gap:16px;align-items:center;}
+.mem .em{font-size:26px;}
+.mem b{font-size:16.5px;display:block;margin-bottom:4px;}
+.mem p{font-size:14px;color:#57606a;line-height:1.7;}
+.rule{flex:1;background:#ffebe9;border:1.5px solid #ff818266;border-radius:14px;padding:18px 24px;display:flex;gap:16px;align-items:center;}
+.rule .em{font-size:26px;}
+.rule b{font-size:16.5px;color:#cf222e;display:block;margin-bottom:4px;}
+.rule p{font-size:14px;color:#57606a;line-height:1.7;}
+</style>
+</head>
+<body>
+<h2>架构：为什么它<span>不会瞎编</span></h2>
+<div class="sub">确定性计算与语言生成分离——LLM 只解读不排盘，每个数字都可追溯</div>
+<div class="flow">
+  <div class="node"><div class="em">📥</div><h3>用户输入</h3><p>公历 / 农历（含闰月）<br>时辰（不详可兜底）<br>性别</p></div>
+  <div class="arr">→</div>
+  <div class="node core"><div class="em">⚙️</div><h3>iztro 排盘引擎</h3><p>确定性算法 v2.5.8<br>十干四化 · 五行局起运<br>立春分界 · 阳男阴女顺逆</p></div>
+  <div class="arr">→</div>
+  <div class="node"><div class="em">🀄</div><h3>结构化命盘</h3><p>十二宫 · 四化 · 格局<br>大限 · 流年 · 12 流月<br>JSON / 文本双输出</p></div>
+  <div class="arr">→</div>
+  <div class="node core2"><div class="em">📖</div><h3>LLM × 知识库</h3><p>解读指南 / 合盘指南<br>流派差异应答<br>语言红线约束</p></div>
+  <div class="arr">→</div>
+  <div class="node"><div class="em">📄</div><h3>解读报告</h3><p>总断 → 命格 → 专题<br>大限流年节奏<br>行动建议 + 免责声明</p></div>
+</div>
+<div class="loop">
+  <div class="mem"><div class="em">🧠</div><div><b>本地记忆档案（跨对话）</b><p>出生信息确认后存 data/profiles/，下次排盘免重复询问；仅存本机，可查看可删除。</p></div></div>
+  <div class="rule"><div class="em">🚫</div><div><b>铁律：禁止 LLM 手算背盘</b><p>所有星曜、四化、大限数据必须来自脚本输出，解读不得补出盘上没有的星曜。</p></div></div>
+</div>
+</body>
+</html>

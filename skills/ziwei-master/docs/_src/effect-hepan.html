@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1280px;height:640px;overflow:hidden;font-family:'Noto Sans SC',sans-serif;background:linear-gradient(150deg,#141a2e,#1b2340);color:#e8eaf2;padding:46px 56px;}
+h2{font-family:'Noto Serif SC',serif;font-size:34px;color:#fff;}
+h2 span{color:#e5b567;}
+.sub{margin-top:10px;font-size:15px;color:#9aa3bd;}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px;}
+.p{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px 26px;}
+.p .who{display:flex;align-items:center;gap:12px;}
+.av{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif SC',serif;font-size:22px;font-weight:900;}
+.av.a{background:#e5b567;color:#1b2340;} .av.b{background:#7ee0d2;color:#1b2340;}
+.who b{font-size:20px;}
+.who span{font-size:13px;color:#9aa3bd;display:block;margin-top:2px;}
+.row{margin-top:16px;font-size:15px;line-height:1.9;color:#c9d1e4;}
+.row b{color:#fff;font-weight:700;}
+.row .tg{color:#e5b567;} .row .tb{color:#7ee0d2;}
+.kw{margin-top:8px;font-size:13.5px;color:#8b949e;font-family:'JetBrains Mono',monospace;}
+.sync{margin-top:22px;background:rgba(229,181,103,.09);border:1px solid rgba(229,181,103,.4);border-radius:16px;padding:22px 28px;display:flex;align-items:center;gap:26px;}
+.sync .lab{font-size:15px;font-weight:700;color:#e5b567;white-space:nowrap;line-height:1.6;}
+.sync .txt{font-size:15.5px;line-height:1.85;color:#e8eaf2;}
+.sync .txt b{color:#e5b567;}
+.foot{margin-top:20px;font-size:13.5px;color:#7d86a3;}
+</style>
+</head>
+<body>
+<h2>双人合盘 · <span>确定性计算 + 谨慎解读</span></h2>
+<div class="sub">先各自感情模式 → 再互动模式 → 再冲突点 → 再经营建议（hepan-guide.md 四步法）</div>
+<div class="duo">
+  <div class="p">
+    <div class="who"><div class="av a">甲</div><div><b>男 · 1990-5-15 未时</b><span>庚午 辛巳 庚辰 癸未</span></div></div>
+    <div class="row">命宫主星：<b class="tg">紫微 · 天相</b>（土五局）<br>夫妻宫：<b>甲申 · 贪狼</b>，坐禄存天马<br>福德宫：七杀 · 官禄宫：廉贞<br>生年四化：太阳禄 武曲权 天同忌 太阴科</div>
+    <div class="kw">命宫型态：紫府系</div>
+  </div>
+  <div class="p">
+    <div class="who"><div class="av b">乙</div><div><b>女 · 1992-8-20 巳时</b><span>壬申 戊申 戊辰 丁巳</span></div></div>
+    <div class="row">命宫主星：<b class="tb">空宫（借对宫）</b>（金四局）<br>夫妻宫：<b>癸丑 · 廉贞 七杀</b><br>福德宫：武曲 破军 · 官禄宫：天府<br>生年四化：天梁禄 紫微权 武曲忌</div>
+    <div class="kw">夫妻宫桃花：廉贞</div>
+  </div>
+</div>
+<div class="sync">
+  <div class="lab">契合度指标<br>（算法输出）</div>
+  <div class="txt">双方命宫星系<b>异型</b>：互补空间大，但节奏不同步需磨合 · 桃花星分布：<b>贪狼 × 廉贞</b>，互动有张力。指标只定位相处课题，<b>不作吉凶判定</b>。</div>
+</div>
+<div class="foot">数据来自 ziwei.js hepan 真实输出 · 合盘结论由 LLM 依据 hepan-guide.md 生成，拒绝"绝配/相克"式话术</div>
+</body>
+</html>

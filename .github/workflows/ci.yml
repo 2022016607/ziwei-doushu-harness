@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  p0-gate:
+    name: P0 门禁 + 排盘冒烟
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: P0 回归门禁（7 项断言）
+        working-directory: ziwei-eval
+        run: python -m tests.test_p0
+
+      - name: 指标演示（κ / Wilson / bootstrap）
+        working-directory: ziwei-eval
+        run: python src/metrics.py --demo
+
+      - name: 排盘冒烟测试
+        run: node skills/ziwei-master/scripts/ziwei.js chart --solar 1990-5-15 --time 14:30 --gender 男 --json | head -n 25

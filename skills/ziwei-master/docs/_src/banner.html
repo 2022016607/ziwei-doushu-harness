@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1280px;height:640px;overflow:hidden;font-family:'Noto Sans SC',sans-serif;
+  background:radial-gradient(1200px 600px at 85% -10%, #3b2a63 0%, transparent 55%),
+             radial-gradient(900px 500px at -10% 110%, #1c3a5e 0%, transparent 50%),
+             linear-gradient(135deg,#0b0e1a 0%,#12172b 60%,#0d1120 100%);color:#e8eaf2;position:relative;}
+.stars{position:absolute;inset:0;background-image:
+  radial-gradient(1.5px 1.5px at 12% 20%,rgba(255,255,255,.7),transparent),
+  radial-gradient(1px 1px at 30% 70%,rgba(255,255,255,.5),transparent),
+  radial-gradient(1.5px 1.5px at 55% 15%,rgba(255,255,255,.6),transparent),
+  radial-gradient(1px 1px at 70% 55%,rgba(255,255,255,.45),transparent),
+  radial-gradient(1.5px 1.5px at 88% 30%,rgba(255,255,255,.65),transparent),
+  radial-gradient(1px 1px at 45% 88%,rgba(255,255,255,.4),transparent),
+  radial-gradient(1px 1px at 92% 80%,rgba(255,255,255,.5),transparent);}
+.wrap{position:absolute;inset:0;display:flex;align-items:center;padding:0 64px;gap:56px;}
+.left{flex:1.25;}
+.kicker{font-size:15px;letter-spacing:6px;color:#c9a86a;font-weight:700;margin-bottom:18px;}
+h1{font-family:'Noto Serif SC',serif;font-size:54px;line-height:1.2;color:#fff;white-space:nowrap;}
+h1 .gold{color:#e5b567;}
+.sub{margin-top:20px;font-size:21px;color:#aeb6cc;line-height:1.7;font-weight:400;}
+.sub b{color:#fff;font-weight:700;}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;}
+.badge{font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid rgba(229,181,103,.45);color:#e8d5ae;background:rgba(229,181,103,.08);}
+.grid{flex:1;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.tile{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 18px;}
+.tile.hl{border-color:rgba(229,181,103,.65);background:rgba(229,181,103,.1);}
+.tname{font-size:13px;color:#9aa3bd;letter-spacing:2px;}
+.tstars{font-family:'Noto Serif SC',serif;font-size:22px;color:#fff;margin-top:6px;}
+.tile.hl .tstars{color:#e5b567;}
+.tpos{font-size:12px;color:#7d86a3;margin-top:4px;font-family:'JetBrains Mono',monospace;}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="wrap">
+  <div class="left">
+    <div class="kicker">ZIWEI DOU SHU · SKILL</div>
+    <h1>紫微斗数<br><span class="gold">确定性排盘</span> × AI 解读</h1>
+    <div class="sub">排盘交给 <b>iztro 确定性引擎</b>，逐项可核对；<br>解读交给 <b>知识库驱动的 LLM</b>——一颗星都不许它编。</div>
+    <div class="badges">
+      <span class="badge">公历 / 农历 · 闰月 · 晚子时</span>
+      <span class="badge">命格 · 大限 · 流年 · 流月 · 合盘</span>
+      <span class="badge">JSON / 文本双输出</span>
+      <span class="badge">本地记忆档案</span>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="tile hl"><div class="tname">命宫</div><div class="tstars">紫微 · 天相</div><div class="tpos">丙戌</div></div>
+    <div class="tile"><div class="tname">财帛</div><div class="tstars">武曲 · 天府</div><div class="tpos">壬午 · 化权</div></div>
+    <div class="tile"><div class="tname">夫妻</div><div class="tstars">贪狼</div><div class="tpos">甲申 · 禄存</div></div>
+    <div class="tile"><div class="tname">官禄</div><div class="tstars">廉贞</div><div class="tpos">戊寅 · 庙</div></div>
+    <div class="tile"><div class="tname">迁移</div><div class="tstars">破军</div><div class="tpos">庚辰 · 旺</div></div>
+    <div class="tile"><div class="tname">疾厄</div><div class="tstars">天同</div><div class="tpos">辛巳 · 化忌</div></div>
+  </div>
+</div>
+</body>
+</html>

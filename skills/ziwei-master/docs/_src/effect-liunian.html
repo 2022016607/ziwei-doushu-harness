@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1280px;height:580px;overflow:hidden;font-family:'Noto Sans SC',sans-serif;background:linear-gradient(160deg,#f6f8fa,#eef1f6);padding:44px 56px;color:#1f2328;}
+.top{display:flex;align-items:center;gap:14px;}
+.yr{font-family:'Noto Serif SC',serif;font-size:40px;font-weight:900;}
+.yr span{color:#cf222e;}
+.chiprow{display:flex;gap:10px;margin-top:18px;}
+.chip{font-size:15px;font-weight:700;padding:8px 16px;border-radius:999px;}
+.ch1{background:#ddfbe4;color:#1a7f37;} .ch2{background:#ddf4ff;color:#0969da;}
+.ch3{background:#fbefff;color:#8250df;} .ch4{background:#ffebe9;color:#cf222e;}
+.meta{margin-top:14px;font-size:15px;color:#57606a;}
+.meta b{color:#1f2328;}
+.sec{margin-top:30px;font-size:16px;font-weight:700;color:#57606a;letter-spacing:1px;}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:14px;}
+.m{background:#fff;border:1px solid #d0d7de;border-radius:12px;padding:13px 12px;}
+.m.hot{border-color:#e3b341;background:#fffbf2;box-shadow:0 4px 14px rgba(227,179,65,.25);}
+.mn{font-size:12.5px;color:#8b949e;font-family:'JetBrains Mono',monospace;}
+.mp{font-size:16px;font-weight:700;margin-top:5px;}
+.ms{font-size:12.5px;color:#57606a;margin-top:5px;line-height:1.5;}
+.hot .ms b{color:#9a6700;}
+.foot{margin-top:26px;font-size:14px;color:#8b949e;}
+.foot code{font-family:Consolas,monospace;background:#eff2f5;border-radius:6px;padding:2px 8px;color:#cf222e;font-size:13px;}
+</style>
+</head>
+<body>
+<div class="top"><div class="yr">2026 <span>丙午年</span> 流年运势</div></div>
+<div class="chiprow">
+  <div class="chip ch1">天同化禄</div><div class="chip ch2">天机化权</div>
+  <div class="chip ch3">文昌化科</div><div class="chip ch4">廉贞化忌</div>
+</div>
+<div class="meta">流年命宫落 <b>财帛</b> · 虚岁 37 · 小限宫：迁移 · 流曜齐布（流禄/流羊/流昌…）</div>
+<div class="sec">流月节奏 · 12 个月命宫与月四化（节选标注重点月）</div>
+<div class="grid">
+  <div class="m"><div class="mn">1月</div><div class="mp">子女</div><div class="ms">贪狼禄 · 天机忌</div></div>
+  <div class="m"><div class="mn">2月</div><div class="mp">夫妻</div><div class="ms">武曲禄 · 文曲忌</div></div>
+  <div class="m hot"><div class="mn">3月</div><div class="mp">命宫</div><div class="ms"><b>四化重归生年位</b></div></div>
+  <div class="m"><div class="mn">4月</div><div class="mp">父母</div><div class="ms">巨门禄 · 文昌忌</div></div>
+  <div class="m"><div class="mn">5月</div><div class="mp">福德</div><div class="ms">天梁禄 · 武曲忌</div></div>
+  <div class="m hot"><div class="mn">6月</div><div class="mp">官禄</div><div class="ms"><b>廉贞禄 · 太阳忌</b></div></div>
+  <div class="m"><div class="mn">7月</div><div class="mp">仆役</div><div class="ms">天机禄 · 太阴忌</div></div>
+  <div class="m"><div class="mn">8月</div><div class="mp">迁移</div><div class="ms">天同禄 · 廉贞忌</div></div>
+  <div class="m"><div class="mn">9月</div><div class="mp">疾厄</div><div class="ms">太阴禄 · 巨门忌</div></div>
+  <div class="m"><div class="mn">10月</div><div class="mp">财帛</div><div class="ms">贪狼禄 · 天机忌</div></div>
+  <div class="m"><div class="mn">11月</div><div class="mp">子女</div><div class="ms">武曲禄 · 文曲忌</div></div>
+  <div class="m"><div class="mn">12月</div><div class="mp">夫妻</div><div class="ms">太阳禄 · 天同忌</div></div>
+</div>
+<div class="foot">数据来自 <code>ziwei.js liunian --year 2026</code> 真实输出 · 流月只做节奏提示，不做精确到日的预言</div>
+</body>
+</html>

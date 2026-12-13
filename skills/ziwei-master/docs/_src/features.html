@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1280px;height:800px;overflow:hidden;font-family:'Noto Sans SC',sans-serif;background:#f6f8fa;color:#1f2328;padding:48px 56px;}
+.hd{display:flex;align-items:baseline;gap:16px;margin-bottom:8px;}
+h2{font-size:30px;font-weight:900;color:#1f2328;}
+.hd span{font-size:15px;color:#656d76;}
+.hd .tag{margin-left:auto;font-size:13px;color:#8250df;border:1px solid #d8b9ff;background:#fbf0ff;padding:4px 12px;border-radius:999px;}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px;}
+.card{background:#fff;border:1px solid #d0d7de;border-radius:16px;padding:26px 24px;height:300px;display:flex;flex-direction:column;}
+.ico{width:52px;height:52px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px;}
+.card h3{font-size:21px;font-weight:700;margin-bottom:10px;}
+.card p{font-size:14.5px;color:#57606a;line-height:1.75;flex:1;}
+.card code{font-family:Consolas,monospace;font-size:12.5px;background:#f6f8fa;border:1px solid #d0d7de;border-radius:6px;padding:2px 7px;color:#8250df;}
+.c1{background:#fdf1f3;} .c2{background:#eef7ff;} .c3{background:#f0fdf4;}
+.c4{background:#fff8e6;} .c5{background:#f5f0ff;} .c6{background:#fff1f7;}
+</style>
+</head>
+<body>
+<div class="hd"><h2>六大能力</h2><span>一个 Skill，覆盖紫微斗数完整链路</span><div class="tag">ziwei-master</div></div>
+<div class="grid">
+  <div class="card"><div class="ico c1">🔮</div><h3>命格分析</h3><p>命宫主星 + 三方四正联动解读，性格底色、决策模式、压力应对一次说透，附格局检测（如君臣庆会）。</p><code>ziwei.js chart</code></div>
+  <div class="card"><div class="ico c2">📅</div><h3>大限 · 十年大运</h3><p>起运岁数 = 五行局数（水2/木3/金4/土5/火6），顺逆行随年干与性别自动判定，当前大限四化一目了然。</p><code>ziwei.js daxian</code></div>
+  <div class="card"><div class="ico c3">🗓️</div><h3>流年 + 12 流月</h3><p>流年四化、流曜落宫，节奏精确到月：哪几个月该进、哪几个月该收，全部来自确定性计算。</p><code>ziwei.js liunian --year</code></div>
+  <div class="card"><div class="ico c4">💞</div><h3>双人合盘</h3><p>感情 / 合伙通用：双方命宫星系型态、桃花星分布、互补与磨合提示。契合指标由算法计算，解读不绝对化。</p><code>ziwei.js hepan</code></div>
+  <div class="card"><div class="ico c5">🏛️</div><h3>单宫深查</h3><p>任意宫位一键下钻：本宫星曜亮度与四化、大限区间、三方四正完整联动，追问不再翻全盘。</p><code>ziwei.js palace 夫妻</code></div>
+  <div class="card"><div class="ico c6">🧠</div><h3>记忆档案</h3><p>出生信息经确认后存入本地档案库，跨对话免重复询问；数据仅存本机，可随时查看与删除。</p><code>profile.js save/list</code></div>
+</div>
+</body>
+</html>
